@@ -1,0 +1,501 @@
+Order_ID,Customer_ID,Product,Category,Order_Date,Quantity,Unit_Price,Discount_Percent,Payment_Method,Order_Status,Shipping_City,Total_Price,Discount_Amount,Final_Amount
+ORD-10358,CUST-1060,Desk lamp,Home,12-08-2026,1,22.75,0.0,Credit card,Processing,Pune,22.75,0.0,22.75
+ORD-10338,CUST-1026,Desk lamp,Home,27-08-2026,5,22.75,10.0,Cash on delivery,Processing,Bengaluru,113.75,11.375,102.375
+ORD-10328,CUST-1152,Notebook,Stationery,13-10-2026,3,3.25,0.0,Debit card,Cancelled,Pune,9.75,0.0,9.75
+ORD-10014,CUST-1064,Keyboard,Electronics,13-03-2026,2,34.99,5.0,Net banking,Returned,,69.98,3.4990000000000006,66.48100000000001
+ORD-10419,CUST-1133,Usb-c cable,Accessories,26-04-2026,2,8.5,15.0,Cash on delivery,Delivered,Chennai,17.0,2.55,14.45
+ORD-10404,CUST-1177,Usb-c cable,Accessories,29-10-2026,2,8.5,0.0,Upi,Returned,Kochi,17.0,0.0,17.0
+ORD-10480,CUST-1096,Usb-c cable,Accessories,07-02-2026,5,8.5,5.0,Cash on delivery,Returned,Chennai,42.5,2.125,40.375
+ORD-10174,CUST-1033,Desk lamp,Home,03-02-2026,5,22.75,0.0,Upi,Returned,Kochi,113.75,0.0,113.75
+ORD-10066,CUST-1170,Laptop stand,Accessories,21-09-2026,1,29.99,5.0,Net banking,Processing,Chennai,29.99,1.4994999999999998,28.490499999999997
+ORD-10467,CUST-1115,Bluetooth speaker,Electronics,24-05-2026,2,45.0,5.0,Debit card,Delivered,Pune,90.0,4.5,85.5
+ORD-10389,CUST-1053,Water bottle,Home,20-04-2026,1,12.0,20.0,Upi,Delivered,Pune,12.0,2.4,9.6
+ORD-10228,CUST-1141,Wireless mouse,Electronics,18-03-2026,3,15.99,0.0,Net banking,Returned,Hyderabad,47.97,0.0,47.97
+ORD-10443,CUST-1012,Wireless mouse,Electronics,,1,15.99,0.0,Cash on delivery,Processing,Hyderabad,15.99,0.0,15.99
+ORD-10110,,Notebook,Stationery,31-01-2026,5,3.25,15.0,Credit card,Shipped,Kochi,16.25,2.4375,13.8125
+ORD-10257,CUST-1033,Water bottle,Home,07-02-2026,4,12.0,15.0,Upi,Delivered,Hyderabad,48.0,7.2,40.8
+ORD-10473,CUST-1069,Laptop stand,Accessories,04-05-2026,1,29.99,0.0,Net banking,Delivered,Delhi,29.99,0.0,29.99
+ORD-10302,CUST-1070,Keyboard,Electronics,28-08-2026,2,34.99,15.0,Debit card,Delivered,Mumbai,69.98,10.497,59.483000000000004
+ORD-10304,CUST-1045,Notebook,Stationery,09-04-2026,5,3.25,20.0,Net banking,Cancelled,Delhi,16.25,3.25,13.0
+ORD-10033,CUST-1026,Bluetooth speaker,Electronics,09-10-2026,1,45.0,10.0,Credit card,Returned,Delhi,45.0,4.5,40.5
+ORD-10295,CUST-1036,Notebook,Stationery,20-05-2026,5,3.25,,Credit card,,Kochi,16.25,,
+ORD-10477,CUST-1155,Wireless mouse,Electronics,30-04-2026,1,15.99,0.0,Debit card,Delivered,Pune,15.99,0.0,15.99
+ORD-10241,CUST-1021,Notebook,Stationery,06-08-2026,1,3.25,20.0,Cash on delivery,Returned,Delhi,3.25,0.65,2.6
+ORD-10203,CUST-1018,Desk lamp,Home,14-08-2026,3,22.75,0.0,Cash on delivery,Cancelled,Kochi,68.25,0.0,68.25
+ORD-10246,CUST-1174,Laptop stand,Accessories,08-11-2026,1,29.99,0.0,Cash on delivery,Delivered,Bengaluru,29.99,0.0,29.99
+ORD-10148,CUST-1147,Keyboard,Electronics,15-07-2026,1,34.99,0.0,Upi,Returned,Mumbai,34.99,0.0,34.99
+ORD-10417,CUST-1171,Desk lamp,Home,10-07-2026,3,0.0,0.0,Debit card,Delivered,Hyderabad,0.0,0.0,0.0
+ORD-10307,CUST-1147,Notebook,Stationery,26-10-2026,3,3.25,5.0,Credit card,Processing,Kochi,9.75,0.4875,9.2625
+ORD-10321,CUST-1119,Bluetooth speaker,Electronics,02-06-2026,1,45.0,0.0,Net banking,Cancelled,Pune,45.0,0.0,45.0
+ORD-10214,CUST-1024,Desk lamp,Home,27-09-2026,2,22.75,20.0,Cash on delivery,Returned,Mumbai,45.5,9.1,36.4
+ORD-10290,CUST-1064,Notebook,Stationery,09-04-2026,5,3.25,10.0,Upi,Returned,Mumbai,16.25,1.625,14.625
+ORD-10362,,Laptop stand,Accessories,04-07-2026,4,29.99,5.0,Credit card,Delivered,Mumbai,119.96,5.997999999999999,113.96199999999999
+ORD-10301,CUST-1028,Wireless mouse,Electronics,05-11-2026,3,15.99,15.0,Upi,Processing,Hyderabad,47.97,7.195499999999999,40.7745
+ORD-10090,CUST-1137,Usb-c cable,Accessories,27-06-2026,5,8.5,0.0,Cash on delivery,Processing,Chennai,42.5,0.0,42.5
+ORD-10456,CUST-1052,Keyboard,Electronics,08-02-2026,3,34.99,0.0,Debit card,Returned,Chennai,104.97,0.0,104.97
+ORD-10269,CUST-1082,Desk lamp,Home,24-02-2026,5,22.75,15.0,Debit card,Cancelled,Chennai,113.75,17.0625,96.6875
+ORD-10119,CUST-1173,Bluetooth speaker,Electronics,11-01-2026,5,45.0,15.0,Upi,Returned,Chennai,225.0,33.75,191.25
+ORD-10498,CUST-1121,Keyboard,Electronics,23-07-2026,1,34.99,5.0,Cash on delivery,Processing,Chennai,34.99,1.7495000000000003,33.240500000000004
+ORD-10451,,Wireless mouse,Electronics,12-07-2026,3,15.99,0.0,Credit card,Shipped,Pune,47.97,0.0,47.97
+ORD-10320,CUST-1138,Laptop stand,Accessories,02-04-2026,3,29.99,0.0,Cash on delivery,Returned,Bengaluru,89.97,0.0,89.97
+ORD-10091,CUST-1028,Desk lamp,Home,08-09-2026,,22.75,10.0,Cash on delivery,Processing,Kochi,,,
+ORD-10377,CUST-1115,Laptop stand,Accessories,07-02-2026,4,29.99,10.0,Net banking,Cancelled,Pune,119.96,11.995999999999999,107.964
+ORD-10139,CUST-1098,Usb-c cable,Accessories,01-10-2026,3,8.5,20.0,Upi,Cancelled,Delhi,25.5,5.1,20.4
+ORD-10102,CUST-1071,Laptop stand,Accessories,05-09-2026,2,29.99,0.0,Net banking,Returned,Pune,59.98,0.0,59.98
+ORD-10460,CUST-1132,Usb-c cable,Accessories,22-07-2026,2,8.5,5.0,Credit card,Processing,Mumbai,17.0,0.85,16.15
+ORD-10430,CUST-1108,Desk lamp,Home,19-10-2026,2,22.75,10.0,Upi,Returned,Kochi,45.5,4.55,40.95
+ORD-10314,CUST-1126,Usb-c cable,Accessories,26-10-2026,2,8.5,20.0,Credit card,Returned,Hyderabad,17.0,3.4,13.6
+ORD-10360,CUST-1048,Desk lamp,Home,10-08-2026,5,22.75,10.0,Net banking,Cancelled,Chennai,113.75,11.375,102.375
+ORD-10156,,Water bottle,Home,16-02-2026,5,12.0,5.0,Credit card,Processing,Pune,60.0,3.0,57.0
+ORD-10368,CUST-1071,Laptop stand,Accessories,11-08-2026,1,29.99,0.0,Cash on delivery,Processing,Hyderabad,29.99,0.0,29.99
+ORD-10297,CUST-1026,Water bottle,Home,30-08-2026,3,12.0,20.0,Debit card,Delivered,Pune,36.0,7.2,28.8
+ORD-10272,CUST-1128,Laptop stand,Accessories,28-08-2026,4,29.99,15.0,Upi,Cancelled,Chennai,119.96,17.994,101.966
+ORD-10411,CUST-1084,Notebook,Stationery,07-09-2026,,3.25,10.0,Net banking,Delivered,Delhi,,,
+ORD-10365,CUST-1154,Desk lamp,Home,02-11-2026,5,22.75,0.0,Upi,Cancelled,Chennai,113.75,0.0,113.75
+ORD-10437,,Wireless mouse,Electronics,31-03-2026,3,15.99,20.0,Credit card,Shipped,Kochi,47.97,9.594,38.376
+ORD-10359,CUST-1070,Water bottle,Home,21-11-2026,3,12.0,0.0,Cash on delivery,Cancelled,Bengaluru,36.0,0.0,36.0
+ORD-10116,CUST-1074,Notebook,,19-10-2026,5,3.25,20.0,Cash on delivery,Delivered,Hyderabad,16.25,3.25,13.0
+ORD-10465,CUST-1013,Desk lamp,Home,25-08-2026,1,22.75,0.0,Debit card,Returned,Hyderabad,22.75,0.0,22.75
+ORD-10052,CUST-1175,Desk lamp,Home,18-04-2026,1,22.75,5.0,Debit card,Delivered,Mumbai,22.75,1.1375,21.6125
+ORD-10271,CUST-1148,Water bottle,Home,17-06-2026,2,12.0,0.0,Upi,Shipped,Delhi,24.0,0.0,24.0
+ORD-10495,CUST-1013,Notebook,Stationery,19-02-2026,3,3.25,,Cash on delivery,Returned,Pune,9.75,,
+ORD-10264,CUST-1148,Wireless mouse,Electronics,25-11-2026,1,15.99,0.0,Upi,Shipped,Delhi,15.99,0.0,15.99
+ORD-10061,CUST-1171,Bluetooth speaker,Electronics,05-02-2026,3,45.0,10.0,Upi,Returned,Mumbai,135.0,13.5,121.5
+ORD-10341,CUST-1063,Desk lamp,Home,19-10-2026,2,22.75,10.0,Cash on delivery,Returned,Kochi,45.5,4.55,40.95
+ORD-10165,CUST-1165,Usb-c cable,Accessories,19-04-2026,4,8.5,0.0,Net banking,Delivered,Chennai,34.0,0.0,34.0
+ORD-10205,CUST-1095,Keyboard,Electronics,30-01-2026,4,34.99,0.0,Upi,Delivered,Kochi,139.96,0.0,139.96
+ORD-10421,CUST-1095,Usb-c cable,Accessories,10-06-2026,1,8.5,0.0,Upi,Shipped,Hyderabad,8.5,0.0,8.5
+ORD-10133,CUST-1089,Laptop stand,Accessories,05-09-2026,4,29.99,15.0,Upi,Returned,Delhi,119.96,17.994,101.966
+ORD-10323,CUST-1158,Usb-c cable,Accessories,03-08-2026,1,8.5,20.0,Credit card,Shipped,Bengaluru,8.5,1.7,6.8
+ORD-10309,CUST-1095,Notebook,Stationery,01-06-2026,1,3.25,20.0,Net banking,Shipped,Bengaluru,3.25,0.65,2.6
+ORD-10083,CUST-1098,Bluetooth speaker,Electronics,,4,45.0,5.0,Upi,Cancelled,Mumbai,180.0,9.0,171.0
+ORD-10441,CUST-1128,Keyboard,Electronics,29-01-2026,5,34.99,5.0,Net banking,Shipped,Mumbai,174.95000000000002,8.7475,166.20250000000001
+ORD-10355,CUST-1046,Notebook,Stationery,17-01-2026,5,3.25,15.0,Upi,Delivered,Bengaluru,16.25,2.4375,13.8125
+ORD-10238,CUST-1010,Water bottle,Home,10-05-2026,5,12.0,10.0,Debit card,Processing,Mumbai,60.0,6.0,54.0
+ORD-10169,CUST-1083,Wireless mouse,Electronics,29-10-2026,3,15.99,0.0,Credit card,Shipped,Mumbai,47.97,0.0,47.97
+ORD-10472,CUST-1136,Wireless mouse,,30-08-2026,3,15.99,0.0,Upi,Returned,Bengaluru,47.97,0.0,47.97
+ORD-10031,CUST-1087,Wireless mouse,Electronics,26-07-2026,1,15.99,0.0,Credit card,Shipped,Bengaluru,15.99,0.0,15.99
+ORD-10023,CUST-1033,Usb-c cable,Accessories,30-09-2026,4,8.5,0.0,Debit card,,Pune,34.0,0.0,34.0
+ORD-10345,CUST-1003,Laptop stand,Accessories,19-03-2026,2,29.99,0.0,Debit card,Returned,Hyderabad,59.98,0.0,59.98
+ORD-10032,CUST-1109,Bluetooth speaker,Electronics,13-03-2026,5,45.0,10.0,Debit card,Processing,Hyderabad,225.0,22.5,202.5
+ORD-10454,CUST-1146,Laptop stand,Accessories,31-10-2026,4,29.99,0.0,Credit card,Cancelled,Kochi,119.96,0.0,119.96
+ORD-10053,CUST-1061,Water bottle,Home,21-03-2026,5,12.0,20.0,Debit card,Shipped,Hyderabad,60.0,12.0,48.0
+ORD-10481,CUST-1041,Desk lamp,Home,11-03-2026,3,22.75,5.0,Cash on delivery,Cancelled,Kochi,68.25,3.4125,64.8375
+ORD-10373,CUST-1126,Desk lamp,Home,21-11-2026,3,22.75,20.0,Net banking,Shipped,Mumbai,68.25,13.65,54.6
+ORD-10244,CUST-1158,Keyboard,Electronics,30-06-2026,1,34.99,20.0,Cash on delivery,,Kochi,34.99,6.998000000000001,27.992
+ORD-10237,CUST-1011,Notebook,Stationery,13-04-2026,2,3.25,0.0,Upi,Processing,Pune,6.5,0.0,6.5
+ORD-10057,CUST-1165,Notebook,Stationery,29-06-2026,1,3.25,5.0,Net banking,Cancelled,Kochi,3.25,0.1625,3.0875
+ORD-10364,CUST-1105,Keyboard,Electronics,20-09-2026,5,34.99,15.0,Credit card,Delivered,Chennai,174.95000000000002,26.242500000000003,148.7075
+ORD-10003,CUST-1007,Bluetooth speaker,Electronics,05-11-2026,2,45.0,15.0,Net banking,Shipped,Kochi,90.0,13.5,76.5
+ORD-10059,CUST-1081,Usb-c cable,Accessories,26-06-2026,5,8.5,10.0,Cash on delivery,Returned,Pune,42.5,4.25,38.25
+ORD-10369,CUST-1161,Usb-c cable,Accessories,07-05-2026,3,8.5,5.0,Cash on delivery,Returned,Pune,25.5,1.275,24.225
+ORD-10229,CUST-1032,Usb-c cable,Accessories,04-06-2026,3,8.5,0.0,Credit card,Shipped,Hyderabad,25.5,0.0,25.5
+ORD-10262,CUST-1129,Notebook,Stationery,17-02-2026,5,3.25,15.0,Debit card,Returned,Pune,16.25,2.4375,13.8125
+ORD-10207,CUST-1083,Wireless mouse,Electronics,07-04-2026,4,15.99,15.0,Net banking,Cancelled,Pune,63.96,9.594,54.366
+ORD-10075,CUST-1039,Desk lamp,Home,12-03-2026,5,22.75,0.0,Debit card,Cancelled,Kochi,113.75,0.0,113.75
+ORD-10399,CUST-1074,Wireless mouse,Electronics,03-10-2026,3,15.99,0.0,Debit card,Cancelled,Pune,47.97,0.0,47.97
+ORD-10303,CUST-1048,Laptop stand,Accessories,12-05-2026,4,0.0,20.0,Credit card,Processing,Delhi,0.0,0.0,0.0
+ORD-10414,CUST-1175,Laptop stand,Accessories,25-06-2026,5,29.99,10.0,Credit card,Delivered,Chennai,149.95,14.995,134.95499999999998
+ORD-10409,CUST-1126,Desk lamp,Home,21-07-2026,,22.75,20.0,Debit card,Returned,Kochi,,,
+ORD-10081,CUST-1170,Wireless mouse,Electronics,16-10-2026,4,15.99,15.0,Credit card,Delivered,Kochi,63.96,9.594,54.366
+ORD-10452,CUST-1037,Bluetooth speaker,Electronics,31-01-2026,4,45.0,10.0,Upi,,Chennai,180.0,18.0,162.0
+ORD-10027,CUST-1016,Bluetooth speaker,Electronics,20-11-2026,1,45.0,,Debit card,Delivered,Chennai,45.0,,
+ORD-10356,CUST-1042,Laptop stand,Accessories,03-06-2026,4,29.99,0.0,Net banking,Shipped,Pune,119.96,0.0,119.96
+ORD-10461,CUST-1143,Laptop stand,Accessories,20-08-2026,1,29.99,10.0,Net banking,Shipped,Chennai,29.99,2.9989999999999997,26.991
+ORD-10121,CUST-1105,Keyboard,Electronics,28-06-2026,1,34.99,10.0,Upi,Processing,Kochi,34.99,3.4990000000000006,31.491
+ORD-10347,CUST-1142,Keyboard,Electronics,30-09-2026,1,34.99,0.0,Cash on delivery,Delivered,Chennai,34.99,0.0,34.99
+ORD-10458,CUST-1119,Desk lamp,Home,07-06-2026,2,22.75,10.0,Upi,Delivered,Chennai,45.5,4.55,40.95
+ORD-10160,CUST-1030,Wireless mouse,Electronics,10-09-2026,1,15.99,5.0,Credit card,Shipped,Pune,15.99,0.7995,15.1905
+ORD-10250,CUST-1144,Laptop stand,Accessories,18-07-2026,,29.99,15.0,Credit card,Processing,Delhi,,,
+ORD-10051,CUST-1111,Desk lamp,Home,17-03-2026,5,22.75,15.0,Debit card,Delivered,Mumbai,113.75,17.0625,96.6875
+ORD-10379,CUST-1043,Usb-c cable,Accessories,01-07-2026,,8.5,0.0,Net banking,Delivered,Pune,,,
+ORD-10294,CUST-1123,Usb-c cable,Accessories,12-05-2026,3,8.5,10.0,Debit card,Shipped,Delhi,25.5,2.55,22.95
+ORD-10015,CUST-1057,Water bottle,Home,05-07-2026,5,12.0,10.0,Debit card,Returned,Hyderabad,60.0,6.0,54.0
+ORD-10329,CUST-1172,Keyboard,Electronics,26-11-2026,1,34.99,5.0,Cash on delivery,Returned,Mumbai,34.99,1.7495000000000003,33.240500000000004
+ORD-10490,CUST-1009,Bluetooth speaker,Electronics,07-02-2026,2,45.0,,Upi,Delivered,Mumbai,90.0,,
+ORD-10115,CUST-1019,Bluetooth speaker,Electronics,14-03-2026,2,45.0,5.0,,Shipped,Delhi,90.0,4.5,85.5
+ORD-10146,CUST-1041,Wireless mouse,Electronics,07-10-2026,4,15.99,5.0,Credit card,Cancelled,Mumbai,63.96,3.198,60.762
+ORD-10004,CUST-1072,Water bottle,Home,29-10-2026,2,12.0,10.0,Credit card,Shipped,Kochi,24.0,2.4,21.6
+ORD-10448,CUST-1075,Keyboard,Electronics,13-04-2026,1,34.99,5.0,Net banking,Processing,Kochi,34.99,1.7495000000000003,33.240500000000004
+ORD-10060,CUST-1066,Usb-c cable,Accessories,08-04-2026,,8.5,15.0,Credit card,Cancelled,Chennai,,,
+ORD-10423,CUST-1161,Laptop stand,Accessories,20-04-2026,4,29.99,5.0,Debit card,Cancelled,Pune,119.96,5.997999999999999,113.96199999999999
+ORD-10166,CUST-1053,Desk lamp,Home,17-10-2026,2,22.75,0.0,Credit card,Returned,Bengaluru,45.5,0.0,45.5
+ORD-10222,CUST-1124,Laptop stand,Accessories,25-11-2026,3,29.99,0.0,Upi,Returned,Chennai,89.97,0.0,89.97
+ORD-10099,CUST-1095,Bluetooth speaker,Electronics,25-10-2026,3,45.0,20.0,Cash on delivery,Returned,Pune,135.0,27.0,108.0
+ORD-10436,CUST-1023,Water bottle,Home,06-05-2026,2,12.0,0.0,Cash on delivery,Delivered,Hyderabad,24.0,0.0,24.0
+ORD-10041,CUST-1062,Desk lamp,Home,10-06-2026,3,22.75,0.0,Upi,Cancelled,Bengaluru,68.25,0.0,68.25
+ORD-10249,CUST-1064,Desk lamp,Home,23-05-2026,4,22.75,5.0,Credit card,Delivered,Kochi,91.0,4.55,86.45
+ORD-10042,CUST-1003,Notebook,Stationery,07-02-2026,4,3.25,5.0,Cash on delivery,Returned,Pune,13.0,0.65,12.35
+ORD-10265,CUST-1128,Water bottle,Home,16-01-2026,5,12.0,20.0,Net banking,Processing,Kochi,60.0,12.0,48.0
+ORD-10194,CUST-1098,Keyboard,Electronics,08-03-2026,4,34.99,0.0,Net banking,Shipped,Pune,139.96,0.0,139.96
+ORD-10206,CUST-1099,Usb-c cable,Accessories,17-09-2026,5,8.5,15.0,Cash on delivery,Returned,Pune,42.5,6.375,36.125
+ORD-10080,CUST-1120,Desk lamp,Home,26-03-2026,4,22.75,20.0,Debit card,Returned,Pune,91.0,18.2,72.8
+ORD-10029,CUST-1063,Laptop stand,Accessories,31-08-2026,,29.99,15.0,Cash on delivery,Cancelled,Bengaluru,,,
+ORD-10218,CUST-1012,Laptop stand,Accessories,13-08-2026,5,29.99,0.0,Cash on delivery,Processing,Kochi,149.95,0.0,149.95
+ORD-10348,CUST-1129,Notebook,Stationery,09-01-2026,5,3.25,5.0,,Shipped,Chennai,16.25,0.8125,15.4375
+ORD-10245,CUST-1104,Wireless mouse,Electronics,23-11-2026,1,15.99,20.0,Upi,Returned,Delhi,15.99,3.198,12.792
+ORD-10282,CUST-1131,Notebook,Stationery,17-09-2026,5,3.25,5.0,Net banking,Cancelled,Kochi,16.25,0.8125,15.4375
+ORD-10058,CUST-1046,Desk lamp,Home,14-05-2026,1,22.75,0.0,Net banking,Processing,Chennai,22.75,0.0,22.75
+ORD-10398,CUST-1105,Water bottle,Home,11-09-2026,5,12.0,15.0,Cash on delivery,Cancelled,Kochi,60.0,9.0,51.0
+ORD-10063,CUST-1108,Notebook,Stationery,09-04-2026,5,3.25,0.0,Cash on delivery,Shipped,Pune,16.25,0.0,16.25
+ORD-10381,CUST-1119,Bluetooth speaker,Electronics,20-07-2026,4,0.0,5.0,,Returned,Bengaluru,0.0,0.0,0.0
+ORD-10112,CUST-1116,Usb-c cable,Accessories,29-07-2026,2,8.5,0.0,Net banking,Cancelled,Mumbai,17.0,0.0,17.0
+ORD-10085,CUST-1052,Usb-c cable,Accessories,07-05-2026,1,8.5,0.0,Credit card,Returned,Bengaluru,8.5,0.0,8.5
+ORD-10243,CUST-1110,Notebook,Stationery,05-11-2026,3,3.25,10.0,Debit card,Cancelled,Mumbai,9.75,0.975,8.775
+ORD-10201,CUST-1045,Usb-c cable,Accessories,12-04-2026,2,8.5,5.0,Net banking,Shipped,Delhi,17.0,0.85,16.15
+ORD-10147,CUST-1117,Notebook,Stationery,09-05-2026,4,3.25,20.0,Upi,Shipped,Hyderabad,13.0,2.6,10.4
+ORD-10189,CUST-1013,Wireless mouse,Electronics,13-11-2026,2,15.99,0.0,Credit card,Processing,Hyderabad,31.98,0.0,31.98
+ORD-10130,CUST-1142,Keyboard,Electronics,22-08-2026,4,34.99,0.0,Debit card,Cancelled,Bengaluru,139.96,0.0,139.96
+ORD-10306,CUST-1067,Keyboard,Electronics,01-04-2026,3,34.99,0.0,Cash on delivery,Shipped,Hyderabad,104.97,0.0,104.97
+ORD-10097,CUST-1126,Bluetooth speaker,Electronics,28-07-2026,1,45.0,0.0,Net banking,Shipped,Kochi,45.0,0.0,45.0
+ORD-10319,CUST-1115,Laptop stand,Accessories,15-07-2026,4,29.99,5.0,Cash on delivery,Cancelled,Chennai,119.96,5.997999999999999,113.96199999999999
+ORD-10418,CUST-1025,Notebook,Stationery,16-02-2026,2,3.25,10.0,Credit card,Shipped,Hyderabad,6.5,0.65,5.85
+ORD-10470,CUST-1123,Wireless mouse,Electronics,03-07-2026,,15.99,20.0,Net banking,Cancelled,Mumbai,,,
+ORD-10142,CUST-1015,Notebook,Stationery,16-06-2026,1,3.25,0.0,Upi,Processing,Mumbai,3.25,0.0,3.25
+ORD-10455,CUST-1081,Laptop stand,Accessories,14-05-2026,2,29.99,5.0,Cash on delivery,Processing,Mumbai,59.98,2.9989999999999997,56.980999999999995
+ORD-10427,CUST-1156,Wireless mouse,Electronics,23-09-2026,3,15.99,0.0,,Shipped,Kochi,47.97,0.0,47.97
+ORD-10363,CUST-1034,Keyboard,Electronics,22-02-2026,3,0.0,5.0,Credit card,Shipped,Hyderabad,0.0,0.0,0.0
+ORD-10163,CUST-1114,Wireless mouse,Electronics,16-08-2026,3,15.99,0.0,Debit card,Processing,Chennai,47.97,0.0,47.97
+ORD-10217,CUST-1153,Wireless mouse,Electronics,09-03-2026,3,15.99,15.0,Cash on delivery,Shipped,Bengaluru,47.97,7.195499999999999,40.7745
+ORD-10325,CUST-1139,Wireless mouse,Electronics,,4,15.99,10.0,Debit card,Delivered,Bengaluru,63.96,6.396,57.564
+ORD-10238,CUST-1095,Wireless mouse,Electronics,05-03-2026,3,15.99,5.0,Cash on delivery,Cancelled,Kochi,47.97,2.3985,45.5715
+ORD-10407,CUST-1132,Notebook,Stationery,17-05-2026,3,3.25,15.0,Credit card,Shipped,Delhi,9.75,1.4625,8.2875
+ORD-10082,CUST-1013,Water bottle,Home,04-04-2026,2,12.0,10.0,Upi,Cancelled,Mumbai,24.0,2.4,21.6
+ORD-10488,CUST-1108,Wireless mouse,Electronics,13-08-2026,1,15.99,10.0,Debit card,Cancelled,Hyderabad,15.99,1.599,14.391
+ORD-10315,CUST-1107,Wireless mouse,Electronics,,4,15.99,0.0,Cash on delivery,Returned,Chennai,63.96,0.0,63.96
+ORD-10188,CUST-1084,Desk lamp,Home,09-06-2026,2,22.75,5.0,Net banking,Returned,Chennai,45.5,2.275,43.225
+ORD-10426,CUST-1154,Usb-c cable,Accessories,04-11-2026,2,8.5,15.0,Net banking,Processing,Delhi,17.0,2.55,14.45
+ORD-10299,CUST-1060,Notebook,Stationery,,1,3.25,0.0,Net banking,Delivered,Bengaluru,3.25,0.0,3.25
+ORD-10180,CUST-1151,Desk lamp,Home,31-01-2026,2,22.75,15.0,Net banking,Returned,Mumbai,45.5,6.825,38.675
+ORD-10439,CUST-1031,Desk lamp,Home,18-05-2026,2,22.75,20.0,Credit card,Processing,Delhi,45.5,9.1,36.4
+ORD-10054,CUST-1106,Wireless mouse,Electronics,20-06-2026,2,15.99,20.0,Debit card,Processing,Bengaluru,31.98,6.396,25.584
+ORD-10396,CUST-1074,Laptop stand,Accessories,08-09-2026,5,29.99,0.0,Debit card,Shipped,,149.95,0.0,149.95
+ORD-10140,CUST-1162,Wireless mouse,Electronics,01-05-2026,5,15.99,0.0,Upi,Shipped,Kochi,79.95,0.0,79.95
+ORD-10268,CUST-1089,Laptop stand,,13-06-2026,3,29.99,20.0,Cash on delivery,Shipped,Delhi,89.97,17.994,71.976
+ORD-10279,CUST-1103,Laptop stand,Accessories,18-09-2026,2,29.99,15.0,Net banking,Delivered,Chennai,59.98,8.997,50.983
+ORD-10067,CUST-1038,Bluetooth speaker,Electronics,12-04-2026,3,45.0,0.0,Credit card,Delivered,Bengaluru,135.0,0.0,135.0
+ORD-10425,CUST-1036,Water bottle,Home,11-06-2026,3,12.0,10.0,Debit card,Processing,Kochi,36.0,3.6,32.4
+ORD-10260,CUST-1089,Laptop stand,Accessories,26-04-2026,2,29.99,5.0,Net banking,Processing,Delhi,59.98,2.9989999999999997,56.980999999999995
+ORD-10366,CUST-1144,Notebook,Stationery,13-02-2026,4,3.25,10.0,Debit card,Returned,Pune,13.0,1.3,11.7
+ORD-10221,CUST-1108,Notebook,Stationery,28-09-2026,4,3.25,15.0,Debit card,Shipped,Delhi,13.0,1.95,11.05
+ORD-10100,CUST-1085,Desk lamp,Home,09-10-2026,4,22.75,20.0,Upi,Cancelled,Mumbai,91.0,18.2,72.8
+ORD-10278,CUST-1096,Usb-c cable,Accessories,21-07-2026,2,8.5,0.0,Upi,Returned,Mumbai,17.0,0.0,17.0
+ORD-10149,CUST-1071,Notebook,Stationery,22-07-2026,1,3.25,20.0,Credit card,Returned,Delhi,3.25,0.65,2.6
+ORD-10016,CUST-1161,Usb-c cable,Accessories,20-03-2026,1,8.5,0.0,Debit card,Cancelled,Pune,8.5,0.0,8.5
+ORD-10164,CUST-1016,Desk lamp,Home,03-07-2026,5,22.75,20.0,Cash on delivery,Processing,Bengaluru,113.75,22.75,91.0
+ORD-10284,CUST-1068,Notebook,Stationery,31-08-2026,1,3.25,15.0,Net banking,Returned,Bengaluru,3.25,0.4875,2.7625
+ORD-10047,CUST-1053,Notebook,Stationery,25-06-2026,5,3.25,0.0,Upi,Returned,Hyderabad,16.25,0.0,16.25
+ORD-10087,CUST-1156,Notebook,Stationery,07-11-2026,3,3.25,0.0,Credit card,Shipped,Mumbai,9.75,0.0,9.75
+ORD-10038,CUST-1136,Wireless mouse,Electronics,15-09-2026,5,15.99,10.0,Debit card,Delivered,Pune,79.95,7.995,71.955
+ORD-10415,CUST-1113,Keyboard,Electronics,22-03-2026,1,34.99,0.0,Cash on delivery,Delivered,Hyderabad,34.99,0.0,34.99
+ORD-10385,CUST-1006,Notebook,Stationery,28-02-2026,1,3.25,20.0,Upi,Delivered,Kochi,3.25,0.65,2.6
+ORD-10331,CUST-1119,Bluetooth speaker,Electronics,15-03-2026,2,45.0,5.0,Credit card,Returned,Hyderabad,90.0,4.5,85.5
+ORD-10173,CUST-1126,Water bottle,Home,25-02-2026,4,12.0,20.0,Cash on delivery,Delivered,Chennai,48.0,9.6,38.4
+ORD-10074,,Bluetooth speaker,Electronics,09-02-2026,3,45.0,10.0,Debit card,Processing,Mumbai,135.0,13.5,121.5
+ORD-10275,CUST-1068,Wireless mouse,Electronics,10-03-2026,1,15.99,10.0,Upi,Cancelled,Mumbai,15.99,1.599,14.391
+ORD-10105,,Laptop stand,Accessories,07-01-2026,4,29.99,0.0,Upi,Cancelled,Hyderabad,119.96,0.0,119.96
+ORD-10213,CUST-1022,Notebook,Stationery,,4,3.25,0.0,Upi,Returned,Hyderabad,13.0,0.0,13.0
+ORD-10254,CUST-1032,Laptop stand,Accessories,25-04-2026,3,29.99,15.0,Debit card,Shipped,Bengaluru,89.97,13.4955,76.4745
+ORD-10017,CUST-1120,Usb-c cable,Accessories,02-11-2026,4,8.5,10.0,Net banking,Processing,Pune,34.0,3.4,30.6
+ORD-10311,CUST-1064,Keyboard,Electronics,22-04-2026,5,34.99,20.0,Net banking,Delivered,Pune,174.95000000000002,34.99,139.96
+ORD-10092,CUST-1134,Keyboard,Electronics,01-04-2026,2,34.99,10.0,Upi,Returned,Delhi,69.98,6.998000000000001,62.982
+ORD-10089,CUST-1063,Bluetooth speaker,Electronics,18-11-2026,1,45.0,15.0,Credit card,Processing,Delhi,45.0,6.75,38.25
+ORD-10428,CUST-1062,Water bottle,Home,28-01-2026,3,12.0,20.0,Cash on delivery,Cancelled,Chennai,36.0,7.2,28.8
+ORD-10141,CUST-1026,Usb-c cable,Accessories,21-11-2026,4,8.5,0.0,Cash on delivery,Shipped,Kochi,34.0,0.0,34.0
+ORD-10195,,Desk lamp,Home,22-01-2026,1,22.75,10.0,Credit card,Cancelled,Chennai,22.75,2.275,20.475
+ORD-10103,CUST-1059,Notebook,Stationery,01-06-2026,1,3.25,0.0,Upi,Shipped,Mumbai,3.25,0.0,3.25
+ORD-10259,CUST-1032,Laptop stand,Accessories,29-01-2026,4,29.99,15.0,Net banking,Shipped,,119.96,17.994,101.966
+ORD-10175,CUST-1076,Desk lamp,Home,29-09-2026,4,22.75,15.0,Cash on delivery,Returned,Pune,91.0,13.65,77.35
+ORD-10171,CUST-1028,Keyboard,Electronics,31-10-2026,3,34.99,15.0,Cash on delivery,Returned,Bengaluru,104.97,15.7455,89.2245
+ORD-10247,CUST-1093,Usb-c cable,Accessories,07-07-2026,2,8.5,20.0,Cash on delivery,Returned,Chennai,17.0,3.4,13.6
+ORD-10158,CUST-1144,Bluetooth speaker,Electronics,14-11-2026,4,45.0,0.0,Upi,Returned,Bengaluru,180.0,0.0,180.0
+ORD-10071,CUST-1171,Usb-c cable,Accessories,26-08-2026,4,8.5,,Net banking,Returned,Pune,34.0,,
+ORD-10134,CUST-1179,Water bottle,Home,07-04-2026,4,12.0,5.0,Debit card,Returned,Hyderabad,48.0,2.4,45.6
+ORD-10281,CUST-1042,Laptop stand,Accessories,13-06-2026,3,29.99,15.0,Cash on delivery,Returned,,89.97,13.4955,76.4745
+ORD-10499,CUST-1095,Water bottle,Home,15-07-2026,2,12.0,5.0,Debit card,Cancelled,Chennai,24.0,1.2,22.8
+ORD-10372,CUST-1123,Desk lamp,Home,13-04-2026,5,22.75,20.0,Upi,Shipped,Hyderabad,113.75,22.75,91.0
+ORD-10223,CUST-1070,Usb-c cable,Accessories,24-03-2026,3,8.5,0.0,Cash on delivery,Returned,Bengaluru,25.5,0.0,25.5
+ORD-10343,CUST-1126,Desk lamp,Home,07-10-2026,2,22.75,0.0,Debit card,Returned,Kochi,45.5,0.0,45.5
+ORD-10351,CUST-1168,Bluetooth speaker,Electronics,11-02-2026,2,45.0,5.0,Credit card,Delivered,Hyderabad,90.0,4.5,85.5
+ORD-10353,CUST-1145,Keyboard,Electronics,19-06-2026,4,34.99,20.0,Credit card,Returned,Chennai,139.96,27.992000000000004,111.968
+ORD-10493,CUST-1156,Wireless mouse,Electronics,26-03-2026,4,15.99,20.0,Cash on delivery,Shipped,Chennai,63.96,12.792,51.168
+ORD-10233,CUST-1163,Wireless mouse,Electronics,23-01-2026,4,15.99,10.0,Cash on delivery,Processing,Mumbai,63.96,6.396,57.564
+ORD-10019,CUST-1068,Water bottle,Home,02-01-2026,2,12.0,,Net banking,Shipped,Pune,24.0,,
+ORD-10178,CUST-1171,Usb-c cable,Accessories,10-06-2026,3,8.5,10.0,Upi,Processing,Bengaluru,25.5,2.55,22.95
+ORD-10387,CUST-1162,Water bottle,Home,27-07-2026,4,12.0,0.0,Debit card,Shipped,Kochi,48.0,0.0,48.0
+ORD-10021,CUST-1154,Laptop stand,Accessories,01-01-2026,5,29.99,15.0,Upi,Cancelled,Chennai,149.95,22.4925,127.45749999999998
+ORD-10056,CUST-1169,Notebook,Stationery,13-01-2026,2,3.25,0.0,Debit card,Cancelled,Mumbai,6.5,0.0,6.5
+ORD-10285,CUST-1135,Wireless mouse,Electronics,29-03-2026,5,15.99,10.0,Net banking,Cancelled,Bengaluru,79.95,7.995,71.955
+ORD-10424,CUST-1036,Keyboard,Electronics,21-02-2026,2,34.99,0.0,Credit card,Returned,Kochi,69.98,0.0,69.98
+ORD-10361,CUST-1022,Notebook,Stationery,07-02-2026,2,3.25,20.0,Upi,Shipped,Hyderabad,6.5,1.3,5.2
+ORD-10035,CUST-1001,Water bottle,Home,14-07-2026,1,12.0,0.0,Cash on delivery,Processing,Delhi,12.0,0.0,12.0
+ORD-10182,CUST-1055,Desk lamp,Home,,1,22.75,15.0,Debit card,Cancelled,Bengaluru,22.75,3.4125,19.3375
+ORD-10185,CUST-1180,Notebook,Stationery,20-05-2026,1,3.25,0.0,Upi,Processing,Mumbai,3.25,0.0,3.25
+ORD-10151,CUST-1159,Desk lamp,Home,08-04-2026,2,22.75,,Upi,Shipped,Kochi,45.5,,
+ORD-10208,CUST-1088,Laptop stand,Accessories,22-02-2026,1,29.99,10.0,Credit card,Returned,Kochi,29.99,2.9989999999999997,26.991
+ORD-10240,CUST-1128,Keyboard,Electronics,06-04-2026,,34.99,5.0,Cash on delivery,Processing,Delhi,,,
+ORD-10293,CUST-1075,Water bottle,Home,16-03-2026,4,12.0,5.0,Credit card,Processing,Kochi,48.0,2.4,45.6
+ORD-10370,CUST-1078,Bluetooth speaker,Electronics,11-03-2026,4,45.0,0.0,Credit card,Cancelled,Mumbai,180.0,0.0,180.0
+ORD-10296,CUST-1058,Bluetooth speaker,Electronics,29-09-2026,2,45.0,0.0,Debit card,Delivered,Chennai,90.0,0.0,90.0
+ORD-10098,CUST-1024,Keyboard,Electronics,09-01-2026,4,34.99,10.0,Upi,Shipped,Hyderabad,139.96,13.996000000000002,125.964
+ORD-10236,CUST-1035,Keyboard,Electronics,04-04-2026,4,34.99,20.0,Credit card,Cancelled,Chennai,139.96,27.992000000000004,111.968
+ORD-10397,CUST-1003,Keyboard,Electronics,03-07-2026,5,34.99,0.0,Cash on delivery,Shipped,Bengaluru,174.95000000000002,0.0,174.95000000000002
+ORD-10453,CUST-1118,Bluetooth speaker,Electronics,10-07-2026,5,45.0,10.0,Credit card,Returned,Chennai,225.0,22.5,202.5
+ORD-10155,CUST-1020,Notebook,Stationery,28-08-2026,3,3.25,0.0,Debit card,Shipped,Delhi,9.75,0.0,9.75
+ORD-10123,CUST-1023,Water bottle,Home,21-08-2026,5,12.0,0.0,Upi,Processing,Mumbai,60.0,0.0,60.0
+ORD-10114,CUST-1170,Bluetooth speaker,Electronics,29-10-2026,3,45.0,20.0,Debit card,Cancelled,Chennai,135.0,27.0,108.0
+ORD-10442,CUST-1173,Laptop stand,Accessories,21-10-2026,3,29.99,0.0,Credit card,Shipped,Kochi,89.97,0.0,89.97
+ORD-10342,CUST-1126,Desk lamp,Home,25-11-2026,,22.75,10.0,Cash on delivery,Shipped,Kochi,,,
+ORD-10172,CUST-1165,Wireless mouse,Electronics,23-08-2026,5,15.99,5.0,Credit card,Delivered,Hyderabad,79.95,3.9975,75.9525
+ORD-10109,CUST-1114,Bluetooth speaker,Electronics,19-08-2026,5,45.0,10.0,Upi,Returned,Hyderabad,225.0,22.5,202.5
+ORD-10079,CUST-1112,Bluetooth speaker,Electronics,20-05-2026,4,45.0,0.0,Cash on delivery,Delivered,Hyderabad,180.0,0.0,180.0
+ORD-10095,CUST-1084,Water bottle,Home,11-09-2026,3,12.0,0.0,Debit card,Cancelled,Bengaluru,36.0,0.0,36.0
+ORD-10062,CUST-1171,Usb-c cable,Accessories,08-06-2026,3,8.5,15.0,,Processing,Hyderabad,25.5,3.825,21.675
+ORD-10337,CUST-1137,Desk lamp,Home,27-08-2026,3,22.75,10.0,Upi,Processing,Mumbai,68.25,6.825,61.425
+ORD-10466,CUST-1175,Water bottle,Home,15-07-2026,4,12.0,0.0,Cash on delivery,Shipped,Mumbai,48.0,0.0,48.0
+ORD-10126,CUST-1034,Wireless mouse,Electronics,09-10-2026,2,15.99,5.0,Upi,Cancelled,Kochi,31.98,1.599,30.381
+ORD-10479,CUST-1038,Laptop stand,Accessories,12-01-2026,3,29.99,0.0,Net banking,Shipped,Delhi,89.97,0.0,89.97
+ORD-10395,,Water bottle,Home,22-10-2026,5,12.0,0.0,Cash on delivery,Shipped,Hyderabad,60.0,0.0,60.0
+ORD-10486,CUST-1086,Laptop stand,Accessories,24-11-2026,1,29.99,20.0,,Delivered,Mumbai,29.99,5.997999999999999,23.991999999999997
+ORD-10422,CUST-1145,Laptop stand,,,2,29.99,0.0,Credit card,Returned,Kochi,59.98,0.0,59.98
+ORD-10274,CUST-1153,Wireless mouse,Electronics,11-09-2026,1,0.0,,Cash on delivery,Processing,Pune,0.0,,
+ORD-10410,CUST-1020,Notebook,Stationery,20-08-2026,4,3.25,10.0,Credit card,Cancelled,Pune,13.0,1.3,11.7
+ORD-10025,CUST-1113,Bluetooth speaker,Electronics,11-07-2026,3,45.0,10.0,Net banking,Cancelled,Chennai,135.0,13.5,121.5
+ORD-10322,CUST-1089,Water bottle,Home,24-08-2026,2,12.0,0.0,Debit card,Processing,Bengaluru,24.0,0.0,24.0
+ORD-10431,CUST-1151,Laptop stand,Accessories,09-01-2026,4,29.99,,Credit card,Delivered,Mumbai,119.96,,
+ORD-10011,CUST-1042,Laptop stand,Accessories,06-05-2026,5,29.99,20.0,Cash on delivery,Cancelled,Mumbai,149.95,29.99,119.96
+ORD-10127,CUST-1156,Keyboard,Electronics,19-11-2026,1,34.99,0.0,Debit card,Shipped,Mumbai,34.99,0.0,34.99
+ORD-10500,,Notebook,Stationery,15-05-2026,4,3.25,10.0,Upi,Returned,Chennai,13.0,1.3,11.7
+ORD-10492,CUST-1153,Usb-c cable,Accessories,23-06-2026,5,8.5,0.0,Net banking,Cancelled,Kochi,42.5,0.0,42.5
+ORD-10179,CUST-1024,Keyboard,Electronics,13-02-2026,1,34.99,0.0,Cash on delivery,Delivered,Kochi,34.99,0.0,34.99
+ORD-10435,CUST-1151,Laptop stand,Accessories,20-07-2026,5,29.99,5.0,Credit card,Processing,Kochi,149.95,7.4975,142.4525
+ORD-10378,,Water bottle,Home,03-08-2026,5,12.0,15.0,Credit card,Processing,Kochi,60.0,9.0,51.0
+ORD-10224,CUST-1090,Water bottle,Home,19-08-2026,1,12.0,0.0,Credit card,Cancelled,Chennai,12.0,0.0,12.0
+ORD-10352,CUST-1015,Water bottle,Home,01-09-2026,4,12.0,15.0,Credit card,Shipped,Chennai,48.0,7.2,40.8
+ORD-10094,CUST-1119,Usb-c cable,Accessories,05-05-2026,,8.5,10.0,Net banking,Returned,Kochi,,,
+ORD-10070,CUST-1119,Water bottle,Home,23-09-2026,2,12.0,0.0,Credit card,Returned,Bengaluru,24.0,0.0,24.0
+ORD-10037,CUST-1139,Notebook,Stationery,24-10-2026,2,3.25,0.0,Credit card,Processing,Chennai,6.5,0.0,6.5
+ORD-10161,CUST-1172,Laptop stand,Accessories,09-07-2026,4,29.99,10.0,Net banking,Cancelled,Pune,119.96,11.995999999999999,107.964
+ORD-10012,CUST-1009,Bluetooth speaker,Electronics,28-04-2026,3,45.0,0.0,Upi,Cancelled,Mumbai,135.0,0.0,135.0
+ORD-10145,CUST-1066,Laptop stand,Accessories,23-11-2026,2,29.99,10.0,Cash on delivery,Processing,Kochi,59.98,5.997999999999999,53.982
+ORD-10354,CUST-1122,Bluetooth speaker,Electronics,18-10-2026,2,45.0,,Upi,Delivered,Chennai,90.0,,
+ORD-10128,CUST-1058,Wireless mouse,Electronics,17-02-2026,5,15.99,10.0,Credit card,Cancelled,Chennai,79.95,7.995,71.955
+ORD-10382,CUST-1076,Desk lamp,Home,23-02-2026,1,22.75,10.0,Cash on delivery,Delivered,Chennai,22.75,2.275,20.475
+ORD-10010,,Desk lamp,Home,17-05-2026,2,22.75,20.0,Credit card,Returned,Kochi,45.5,9.1,36.4
+ORD-10464,CUST-1051,Notebook,Stationery,03-02-2026,1,3.25,0.0,Cash on delivery,Shipped,Chennai,3.25,0.0,3.25
+ORD-10177,,Keyboard,Electronics,23-06-2026,2,34.99,10.0,Cash on delivery,Cancelled,Kochi,69.98,6.998000000000001,62.982
+ORD-10232,CUST-1135,Water bottle,Home,13-02-2026,2,12.0,20.0,Upi,Delivered,Pune,24.0,4.8,19.2
+ORD-10211,CUST-1025,Wireless mouse,Electronics,18-06-2026,3,15.99,0.0,Net banking,Cancelled,Mumbai,47.97,0.0,47.97
+ORD-10129,CUST-1131,Laptop stand,Accessories,30-05-2026,4,29.99,20.0,Upi,Cancelled,Delhi,119.96,23.991999999999997,95.96799999999999
+ORD-10144,CUST-1159,Laptop stand,Accessories,15-07-2026,1,29.99,15.0,Debit card,Cancelled,Pune,29.99,4.4985,25.4915
+ORD-10242,CUST-1027,Laptop stand,Accessories,14-06-2026,5,29.99,5.0,Credit card,Processing,Kochi,149.95,7.4975,142.4525
+ORD-10008,CUST-1012,Desk lamp,Home,05-02-2026,5,22.75,0.0,Debit card,Processing,Chennai,113.75,0.0,113.75
+ORD-10255,CUST-1147,Keyboard,Electronics,11-10-2026,1,34.99,5.0,,Cancelled,Delhi,34.99,1.7495000000000003,33.240500000000004
+ORD-10371,CUST-1111,Water bottle,Home,21-06-2026,3,12.0,10.0,Net banking,Shipped,Mumbai,36.0,3.6,32.4
+ORD-10335,CUST-1078,Bluetooth speaker,Electronics,20-06-2026,4,45.0,0.0,Credit card,Shipped,Bengaluru,180.0,0.0,180.0
+ORD-10009,CUST-1117,Bluetooth speaker,Electronics,23-05-2026,1,45.0,10.0,Upi,Shipped,Mumbai,45.0,4.5,40.5
+ORD-10157,CUST-1150,Usb-c cable,Accessories,15-05-2026,4,8.5,5.0,Cash on delivery,Processing,Chennai,34.0,1.7,32.3
+ORD-10028,CUST-1072,Desk lamp,,02-05-2026,1,22.75,15.0,Cash on delivery,Shipped,Pune,22.75,3.4125,19.3375
+ORD-10267,CUST-1124,Wireless mouse,Electronics,01-08-2026,2,15.99,10.0,Cash on delivery,Shipped,Mumbai,31.98,3.198,28.782
+ORD-10065,CUST-1173,Desk lamp,Home,15-08-2026,4,22.75,10.0,Debit card,Returned,Hyderabad,91.0,9.1,81.9
+ORD-10256,CUST-1080,Laptop stand,Accessories,03-02-2026,5,29.99,0.0,Cash on delivery,Cancelled,Pune,149.95,0.0,149.95
+ORD-10468,CUST-1141,Bluetooth speaker,Electronics,30-07-2026,3,45.0,10.0,Cash on delivery,Delivered,Chennai,135.0,13.5,121.5
+ORD-10154,CUST-1043,Desk lamp,Home,20-05-2026,5,22.75,15.0,Upi,Cancelled,,113.75,17.0625,96.6875
+ORD-10049,CUST-1042,Desk lamp,Home,15-05-2026,2,22.75,20.0,Cash on delivery,Returned,Kochi,45.5,9.1,36.4
+ORD-10209,CUST-1113,Laptop stand,Accessories,13-08-2026,1,29.99,0.0,,Returned,Pune,29.99,0.0,29.99
+ORD-10288,CUST-1144,Wireless mouse,Electronics,17-04-2026,2,15.99,,Upi,Cancelled,Pune,31.98,,
+ORD-10002,CUST-1109,Usb-c cable,Accessories,30-10-2026,5,8.5,0.0,Credit card,Delivered,Chennai,42.5,0.0,42.5
+ORD-10270,CUST-1025,Notebook,Stationery,14-03-2026,4,3.25,0.0,Credit card,Processing,,13.0,0.0,13.0
+ORD-10266,CUST-1077,Notebook,Stationery,27-07-2026,4,3.25,0.0,Cash on delivery,Delivered,Kochi,13.0,0.0,13.0
+ORD-10327,CUST-1170,Desk lamp,Home,15-03-2026,2,22.75,5.0,Net banking,Shipped,Hyderabad,45.5,2.275,43.225
+ORD-10334,CUST-1155,Notebook,Stationery,06-11-2026,4,3.25,20.0,Credit card,,Bengaluru,13.0,2.6,10.4
+ORD-10096,CUST-1153,Desk lamp,Home,24-05-2026,3,22.75,5.0,Upi,Returned,Chennai,68.25,3.4125,64.8375
+ORD-10463,CUST-1166,Bluetooth speaker,Electronics,19-11-2026,4,45.0,5.0,Credit card,Returned,Pune,180.0,9.0,171.0
+ORD-10491,CUST-1044,Notebook,Stationery,25-06-2026,1,3.25,0.0,Cash on delivery,Shipped,Kochi,3.25,0.0,3.25
+ORD-10317,CUST-1109,Bluetooth speaker,Electronics,24-01-2026,5,45.0,0.0,Upi,Delivered,Pune,225.0,0.0,225.0
+ORD-10117,CUST-1139,Notebook,Stationery,14-09-2026,4,3.25,5.0,Cash on delivery,Cancelled,,13.0,0.65,12.35
+ORD-10045,CUST-1028,Usb-c cable,Accessories,01-03-2026,2,8.5,5.0,Net banking,Shipped,Mumbai,17.0,0.85,16.15
+ORD-10162,CUST-1126,Laptop stand,Accessories,20-02-2026,4,29.99,20.0,Net banking,Cancelled,Mumbai,119.96,23.991999999999997,95.96799999999999
+ORD-10386,CUST-1142,Laptop stand,Accessories,31-03-2026,2,29.99,15.0,Debit card,Processing,Pune,59.98,8.997,50.983
+ORD-10118,CUST-1155,Wireless mouse,Electronics,15-06-2026,4,15.99,20.0,Upi,Delivered,Chennai,63.96,12.792,51.168
+ORD-10289,CUST-1137,Water bottle,Home,24-08-2026,,12.0,0.0,Upi,Returned,Mumbai,,,
+ORD-10078,CUST-1077,Water bottle,Home,30-06-2026,4,12.0,0.0,Cash on delivery,Cancelled,Pune,48.0,0.0,48.0
+ORD-10489,CUST-1026,Water bottle,Home,12-07-2026,3,12.0,15.0,Cash on delivery,Returned,Kochi,36.0,5.4,30.6
+ORD-10064,CUST-1078,Notebook,Stationery,01-01-2026,4,3.25,15.0,Upi,Shipped,Hyderabad,13.0,1.95,11.05
+ORD-10402,CUST-1140,Desk lamp,Home,14-08-2026,5,22.75,0.0,Debit card,Cancelled,Chennai,113.75,0.0,113.75
+ORD-10390,CUST-1084,Usb-c cable,Accessories,07-07-2026,5,8.5,0.0,,Cancelled,Chennai,42.5,0.0,42.5
+ORD-10231,CUST-1001,Bluetooth speaker,Electronics,08-08-2026,2,45.0,5.0,Net banking,Processing,Bengaluru,90.0,4.5,85.5
+ORD-10298,CUST-1123,Laptop stand,Accessories,01-09-2026,,29.99,20.0,Debit card,Processing,Mumbai,,,
+ORD-10187,CUST-1056,Wireless mouse,Electronics,29-09-2026,1,15.99,20.0,Cash on delivery,Cancelled,Hyderabad,15.99,3.198,12.792
+ORD-10339,CUST-1145,Desk lamp,Home,24-01-2026,3,22.75,10.0,Debit card,Shipped,Chennai,68.25,6.825,61.425
+ORD-10200,CUST-1090,Usb-c cable,Accessories,10-04-2026,5,8.5,15.0,Upi,Shipped,Bengaluru,42.5,6.375,36.125
+ORD-10457,CUST-1120,Laptop stand,Accessories,19-08-2026,1,29.99,0.0,,Cancelled,Chennai,29.99,0.0,29.99
+ORD-10122,CUST-1178,Usb-c cable,Accessories,30-07-2026,2,8.5,5.0,Cash on delivery,Processing,Kochi,17.0,0.85,16.15
+ORD-10469,CUST-1052,Notebook,Stationery,03-08-2026,4,3.25,0.0,,Shipped,Kochi,13.0,0.0,13.0
+ORD-10434,CUST-1021,Laptop stand,Accessories,08-06-2026,3,29.99,0.0,Net banking,Shipped,Delhi,89.97,0.0,89.97
+ORD-10308,CUST-1120,Desk lamp,Home,02-03-2026,2,22.75,0.0,Upi,Shipped,Hyderabad,45.5,0.0,45.5
+ORD-10462,CUST-1004,Keyboard,Electronics,04-03-2026,1,34.99,0.0,Credit card,Shipped,Bengaluru,34.99,0.0,34.99
+ORD-10159,CUST-1167,Usb-c cable,Accessories,04-06-2026,4,8.5,20.0,Cash on delivery,Delivered,Bengaluru,34.0,6.8,27.2
+ORD-10086,CUST-1145,Bluetooth speaker,Electronics,28-02-2026,2,45.0,10.0,Debit card,Cancelled,Kochi,90.0,9.0,81.0
+ORD-10226,CUST-1038,Wireless mouse,Electronics,21-06-2026,3,15.99,0.0,Debit card,Delivered,Mumbai,47.97,0.0,47.97
+ORD-10263,CUST-1155,Laptop stand,Accessories,16-11-2026,2,29.99,20.0,Upi,,Chennai,59.98,11.995999999999999,47.983999999999995
+ORD-10332,CUST-1100,Water bottle,Home,10-03-2026,5,12.0,15.0,Debit card,Processing,Bengaluru,60.0,9.0,51.0
+ORD-10413,CUST-1083,Water bottle,Home,18-05-2026,2,12.0,10.0,Upi,Processing,Pune,24.0,2.4,21.6
+ORD-10077,CUST-1100,Water bottle,Home,04-08-2026,1,12.0,0.0,Net banking,Delivered,Delhi,12.0,0.0,12.0
+ORD-10391,CUST-1081,Notebook,Stationery,24-11-2026,4,3.25,15.0,Net banking,Cancelled,Pune,13.0,1.95,11.05
+ORD-10376,CUST-1036,Usb-c cable,Accessories,13-09-2026,4,8.5,20.0,Upi,Shipped,Mumbai,34.0,6.8,27.2
+ORD-10088,CUST-1148,Usb-c cable,Accessories,09-06-2026,5,8.5,0.0,Cash on delivery,Cancelled,Kochi,42.5,0.0,42.5
+ORD-10183,CUST-1030,Usb-c cable,Accessories,08-07-2026,3,8.5,15.0,Upi,Returned,Bengaluru,25.5,3.825,21.675
+ORD-10106,CUST-1065,Keyboard,Electronics,27-01-2026,3,34.99,0.0,Cash on delivery,Delivered,Delhi,104.97,0.0,104.97
+ORD-10450,CUST-1007,,Electronics,29-07-2026,2,,0.0,Debit card,Returned,Mumbai,,,
+ORD-10050,CUST-1020,Water bottle,Home,27-02-2026,5,12.0,0.0,Debit card,Returned,Chennai,60.0,0.0,60.0
+ORD-10383,CUST-1117,Laptop stand,Accessories,25-06-2026,3,29.99,5.0,Debit card,Returned,Hyderabad,89.97,4.4985,85.47149999999999
+ORD-10006,CUST-1155,Water bottle,Home,26-06-2026,1,12.0,5.0,Upi,Delivered,Kochi,12.0,0.6,11.4
+ORD-10018,CUST-1069,Wireless mouse,Electronics,02-10-2026,1,15.99,20.0,Upi,Delivered,Mumbai,15.99,3.198,12.792
+ORD-10235,CUST-1140,Desk lamp,Home,30-06-2026,2,22.75,0.0,Upi,Shipped,Delhi,45.5,0.0,45.5
+ORD-10405,CUST-1053,Water bottle,Home,13-03-2026,2,12.0,15.0,Debit card,Delivered,Pune,24.0,3.6,20.4
+ORD-10496,CUST-1001,Keyboard,Electronics,04-07-2026,2,34.99,0.0,Cash on delivery,Delivered,Mumbai,69.98,0.0,69.98
+ORD-10107,CUST-1148,Usb-c cable,Accessories,07-02-2026,4,8.5,10.0,Credit card,Shipped,Bengaluru,34.0,3.4,30.6
+ORD-10135,CUST-1122,Bluetooth speaker,Electronics,12-06-2026,4,45.0,0.0,Cash on delivery,Cancelled,Kochi,180.0,0.0,180.0
+ORD-10406,CUST-1138,Desk lamp,Home,02-11-2026,5,22.75,5.0,Debit card,Processing,Kochi,113.75,5.6875,108.0625
+ORD-10227,CUST-1115,Keyboard,Electronics,29-08-2026,2,34.99,20.0,Net banking,Delivered,Chennai,69.98,13.996000000000002,55.984
+ORD-10215,CUST-1055,Wireless mouse,Electronics,03-04-2026,3,15.99,5.0,Upi,Cancelled,Bengaluru,47.97,2.3985,45.5715
+ORD-10191,CUST-1073,Usb-c cable,Accessories,26-02-2026,3,8.5,10.0,Net banking,Cancelled,Pune,25.5,2.55,22.95
+ORD-10444,CUST-1168,Laptop stand,Accessories,11-10-2026,2,29.99,0.0,Cash on delivery,Shipped,Mumbai,59.98,0.0,59.98
+ORD-10283,CUST-1085,Notebook,Stationery,08-07-2026,4,3.25,0.0,Credit card,Cancelled,Pune,13.0,0.0,13.0
+ORD-10030,CUST-1091,Usb-c cable,Accessories,09-08-2026,1,8.5,20.0,Cash on delivery,Cancelled,Hyderabad,8.5,1.7,6.8
+ORD-10170,CUST-1135,Wireless mouse,Electronics,04-08-2026,2,15.99,20.0,Credit card,Delivered,Hyderabad,31.98,6.396,25.584
+ORD-10181,CUST-1014,Usb-c cable,Accessories,05-08-2026,4,8.5,,Upi,Returned,Mumbai,34.0,,
+ORD-10101,CUST-1050,Notebook,Stationery,03-03-2026,,3.25,0.0,Upi,Delivered,Kochi,,,
+ORD-10198,CUST-1151,Water bottle,Home,12-08-2026,1,12.0,0.0,Cash on delivery,Returned,Chennai,12.0,0.0,12.0
+ORD-10210,CUST-1100,Laptop stand,Accessories,25-05-2026,3,29.99,5.0,Cash on delivery,Processing,Kochi,89.97,4.4985,85.47149999999999
+ORD-10136,CUST-1129,Laptop stand,Accessories,06-03-2026,4,29.99,0.0,Net banking,Processing,Delhi,119.96,0.0,119.96
+ORD-10474,CUST-1045,Bluetooth speaker,Electronics,01-07-2026,5,45.0,10.0,,Shipped,Pune,225.0,22.5,202.5
+ORD-10432,CUST-1130,Bluetooth speaker,Electronics,23-07-2026,1,45.0,0.0,Upi,Returned,Delhi,45.0,0.0,45.0
+ORD-10199,CUST-1057,Water bottle,Home,23-06-2026,3,12.0,20.0,Upi,Shipped,Chennai,36.0,7.2,28.8
+ORD-10374,CUST-1030,Water bottle,Home,06-07-2026,3,12.0,10.0,Net banking,Shipped,Pune,36.0,3.6,32.4
+ORD-10167,CUST-1153,Bluetooth speaker,Electronics,17-03-2026,2,45.0,5.0,,Processing,Delhi,90.0,4.5,85.5
+ORD-10388,CUST-1051,Water bottle,Home,11-11-2026,4,12.0,0.0,Cash on delivery,Returned,Hyderabad,48.0,0.0,48.0
+ORD-10137,CUST-1117,Usb-c cable,Accessories,27-09-2026,4,8.5,0.0,Credit card,Shipped,Hyderabad,34.0,0.0,34.0
+ORD-10286,CUST-1049,Bluetooth speaker,Electronics,26-02-2026,1,45.0,15.0,Credit card,Cancelled,Mumbai,45.0,6.75,38.25
+ORD-10336,CUST-1053,Usb-c cable,Accessories,06-11-2026,4,8.5,0.0,Cash on delivery,Shipped,Pune,34.0,0.0,34.0
+ORD-10132,CUST-1151,Wireless mouse,Electronics,02-06-2026,3,15.99,20.0,,Cancelled,Delhi,47.97,9.594,38.376
+ORD-10040,CUST-1159,Bluetooth speaker,Electronics,21-01-2026,5,45.0,15.0,,Cancelled,Kochi,225.0,33.75,191.25
+ORD-10216,CUST-1076,Bluetooth speaker,Electronics,09-02-2026,2,45.0,0.0,Credit card,Returned,Delhi,90.0,0.0,90.0
+ORD-10044,CUST-1041,Usb-c cable,Accessories,26-05-2026,2,8.5,5.0,Cash on delivery,Returned,Kochi,17.0,0.85,16.15
+ORD-10055,CUST-1057,Usb-c cable,Accessories,29-08-2026,4,8.5,0.0,Debit card,Cancelled,Mumbai,34.0,0.0,34.0
+ORD-10478,CUST-1052,Keyboard,Electronics,11-11-2026,1,34.99,5.0,Debit card,Processing,Kochi,34.99,1.7495000000000003,33.240500000000004
+ORD-10300,CUST-1127,Water bottle,Home,23-07-2026,2,12.0,0.0,Debit card,Processing,Chennai,24.0,0.0,24.0
+ORD-10459,CUST-1011,Laptop stand,Accessories,05-11-2026,3,29.99,20.0,Debit card,Processing,Bengaluru,89.97,17.994,71.976
+ORD-10305,CUST-1103,Water bottle,Home,14-02-2026,5,12.0,5.0,Credit card,Shipped,Bengaluru,60.0,3.0,57.0
+ORD-10036,CUST-1170,Keyboard,Electronics,12-10-2026,3,34.99,10.0,Cash on delivery,Shipped,Bengaluru,104.97,10.497,94.473
+ORD-10316,CUST-1102,Keyboard,Electronics,12-01-2026,3,34.99,20.0,Upi,Delivered,Kochi,104.97,20.994,83.976
+ORD-10310,CUST-1156,Laptop stand,Accessories,21-08-2026,4,29.99,0.0,Upi,Cancelled,Kochi,119.96,0.0,119.96
+ORD-10277,CUST-1116,Notebook,Stationery,16-09-2026,1,3.25,10.0,,Processing,Delhi,3.25,0.325,2.925
+ORD-10125,,Wireless mouse,Electronics,05-07-2026,2,15.99,15.0,Cash on delivery,Cancelled,Delhi,31.98,4.797,27.183
+ORD-10143,CUST-1106,Water bottle,Home,29-09-2026,2,12.0,0.0,Net banking,Shipped,Bengaluru,24.0,0.0,24.0
+ORD-10111,CUST-1041,Bluetooth speaker,Electronics,11-02-2026,3,45.0,20.0,Debit card,Shipped,Pune,135.0,27.0,108.0
+ORD-10324,CUST-1115,Usb-c cable,Accessories,18-01-2026,1,8.5,15.0,Net banking,Delivered,Bengaluru,8.5,1.275,7.225
+ORD-10333,CUST-1024,Desk lamp,Home,09-07-2026,1,22.75,10.0,Net banking,Shipped,Chennai,22.75,2.275,20.475
+ORD-10394,CUST-1096,Bluetooth speaker,Electronics,04-04-2026,3,45.0,0.0,Debit card,Returned,,135.0,0.0,135.0
+ORD-10440,CUST-1068,Water bottle,Home,02-02-2026,3,12.0,15.0,Net banking,Delivered,Hyderabad,36.0,5.4,30.6
+ORD-10108,CUST-1143,Notebook,Stationery,02-03-2026,1,3.25,0.0,Cash on delivery,Returned,Pune,3.25,0.0,3.25
+ORD-10447,CUST-1080,Water bottle,Home,25-05-2026,1,12.0,10.0,Upi,Delivered,,12.0,1.2,10.8
+ORD-10013,CUST-1055,Usb-c cable,Accessories,11-06-2026,2,8.5,,Cash on delivery,Cancelled,Kochi,17.0,,
+ORD-10273,CUST-1062,Usb-c cable,Accessories,23-08-2026,4,8.5,15.0,Debit card,Returned,Mumbai,34.0,5.1,28.9
+ORD-10048,CUST-1109,Notebook,Stationery,21-11-2026,1,3.25,0.0,Upi,Delivered,Chennai,3.25,0.0,3.25
+ORD-10204,CUST-1091,Notebook,Stationery,29-01-2026,3,3.25,15.0,Net banking,,Mumbai,9.75,1.4625,8.2875
+ORD-10446,CUST-1046,Usb-c cable,Accessories,27-01-2026,5,8.5,20.0,Debit card,Returned,Chennai,42.5,8.5,34.0
+ORD-10120,CUST-1072,Laptop stand,Accessories,15-08-2026,4,29.99,15.0,Debit card,Returned,Hyderabad,119.96,17.994,101.966
+ORD-10022,CUST-1015,Usb-c cable,Accessories,03-05-2026,3,8.5,5.0,Debit card,Returned,Chennai,25.5,1.275,24.225
+ORD-10403,CUST-1068,Bluetooth speaker,Electronics,19-08-2026,3,45.0,0.0,Upi,Delivered,Hyderabad,135.0,0.0,135.0
+ORD-10084,CUST-1014,Usb-c cable,Accessories,04-10-2026,4,8.5,0.0,Upi,Shipped,Kochi,34.0,0.0,34.0
+ORD-10131,CUST-1088,Laptop stand,Accessories,01-08-2026,1,29.99,5.0,Net banking,,Delhi,29.99,1.4994999999999998,28.490499999999997
+ORD-10484,CUST-1155,Water bottle,Home,04-04-2026,5,12.0,0.0,Upi,Returned,Bengaluru,60.0,0.0,60.0
+ORD-10330,CUST-1097,Water bottle,Home,03-06-2026,4,12.0,0.0,Debit card,Returned,Hyderabad,48.0,0.0,48.0
+ORD-10230,CUST-1153,Keyboard,Electronics,13-09-2026,1,34.99,0.0,Net banking,Delivered,Kochi,34.99,0.0,34.99
+ORD-10497,CUST-1053,Keyboard,Electronics,14-01-2026,2,34.99,0.0,Debit card,Processing,Chennai,69.98,0.0,69.98
+ORD-10287,CUST-1106,Water bottle,Home,15-04-2026,2,12.0,10.0,Net banking,Returned,Hyderabad,24.0,2.4,21.6
+ORD-10124,CUST-1169,Usb-c cable,Accessories,01-01-2026,4,8.5,15.0,Net banking,Cancelled,Hyderabad,34.0,5.1,28.9
+ORD-10034,CUST-1105,Wireless mouse,Electronics,27-03-2026,1,15.99,0.0,Cash on delivery,Cancelled,,15.99,0.0,15.99
+ORD-10476,CUST-1139,Laptop stand,Accessories,10-09-2026,5,29.99,0.0,Upi,Shipped,Hyderabad,149.95,0.0,149.95
+ORD-10005,CUST-1056,Water bottle,Home,21-03-2026,3,12.0,5.0,Upi,Delivered,Chennai,36.0,1.8,34.2
+ORD-10412,CUST-1017,Usb-c cable,Accessories,03-07-2026,4,8.5,20.0,Net banking,Cancelled,Bengaluru,34.0,6.8,27.2
+ORD-10020,CUST-1156,Usb-c cable,Accessories,17-09-2026,3,8.5,20.0,Debit card,Shipped,Mumbai,25.5,5.1,20.4
+ORD-10220,CUST-1174,Notebook,Stationery,08-07-2026,4,3.25,0.0,Net banking,Cancelled,Hyderabad,13.0,0.0,13.0
+ORD-10380,CUST-1003,Water bottle,Home,24-02-2026,3,12.0,10.0,Credit card,Processing,Bengaluru,36.0,3.6,32.4
+ORD-10076,CUST-1105,Laptop stand,Accessories,01-08-2026,2,29.99,0.0,Upi,Returned,Hyderabad,59.98,0.0,59.98
+ORD-10420,CUST-1123,Desk lamp,Home,09-03-2026,1,22.75,10.0,Credit card,Shipped,Hyderabad,22.75,2.275,20.475
+ORD-10357,CUST-1036,Water bottle,Home,16-07-2026,5,12.0,5.0,Credit card,Returned,Kochi,60.0,3.0,57.0
+ORD-10150,CUST-1074,Wireless mouse,Electronics,12-09-2026,5,15.99,20.0,Debit card,Returned,Delhi,79.95,15.99,63.96
+ORD-10225,CUST-1099,Water bottle,Home,01-05-2026,5,12.0,5.0,Credit card,Processing,Bengaluru,60.0,3.0,57.0
+ORD-10248,CUST-1114,Laptop stand,Accessories,10-07-2026,4,29.99,5.0,Credit card,Returned,Bengaluru,119.96,5.997999999999999,113.96199999999999
+ORD-10475,CUST-1180,Desk lamp,Home,15-01-2026,3,22.75,15.0,Upi,Returned,Pune,68.25,10.2375,58.0125
+ORD-10152,CUST-1009,Usb-c cable,Accessories,14-08-2026,1,8.5,5.0,Net banking,Processing,Kochi,8.5,0.425,8.075
+ORD-10483,CUST-1033,Laptop stand,Accessories,31-05-2026,4,29.99,5.0,Debit card,Delivered,Kochi,119.96,5.997999999999999,113.96199999999999
+ORD-10318,CUST-1074,Wireless mouse,Electronics,17-01-2026,,15.99,10.0,Cash on delivery,Shipped,Delhi,,,
+ORD-10292,CUST-1074,Desk lamp,Home,21-05-2026,5,22.75,20.0,Credit card,Returned,Kochi,113.75,22.75,91.0
+ORD-10234,CUST-1062,Wireless mouse,Electronics,26-06-2026,3,15.99,0.0,Credit card,Returned,Kochi,47.97,0.0,47.97
+ORD-10280,CUST-1122,Wireless mouse,Electronics,20-06-2026,2,15.99,20.0,Net banking,Cancelled,Bengaluru,31.98,6.396,25.584
+ORD-10072,CUST-1110,Desk lamp,Home,16-09-2026,4,22.75,15.0,Net banking,Cancelled,Bengaluru,91.0,13.65,77.35
+ORD-10253,CUST-1075,Desk lamp,Home,05-10-2026,1,22.75,15.0,Upi,Shipped,Kochi,22.75,3.4125,19.3375
+ORD-10093,CUST-1069,Keyboard,Electronics,31-10-2026,4,34.99,10.0,Upi,Shipped,Delhi,139.96,13.996000000000002,125.964
+ORD-10482,CUST-1178,Desk lamp,Home,15-10-2026,2,22.75,20.0,Net banking,Processing,Bengaluru,45.5,9.1,36.4
+ORD-10350,CUST-1096,Desk lamp,Home,10-02-2026,3,22.75,10.0,Cash on delivery,Cancelled,,68.25,6.825,61.425
+ORD-10416,CUST-1041,Bluetooth speaker,Electronics,04-06-2026,2,45.0,20.0,Upi,Delivered,Kochi,90.0,18.0,72.0
+ORD-10375,,Laptop stand,Accessories,25-08-2026,5,29.99,0.0,Cash on delivery,Processing,Delhi,149.95,0.0,149.95
+ORD-10401,CUST-1147,Keyboard,Electronics,,5,34.99,15.0,Credit card,Processing,Delhi,174.95000000000002,26.242500000000003,148.7075
+ORD-10193,CUST-1075,Notebook,Stationery,11-05-2026,2,3.25,0.0,Upi,Delivered,Chennai,6.5,0.0,6.5
+ORD-10258,CUST-1142,Keyboard,,03-07-2026,,34.99,5.0,Net banking,Shipped,Delhi,,,
+ORD-10485,CUST-1020,Usb-c cable,Accessories,19-06-2026,4,8.5,0.0,Debit card,Processing,Mumbai,34.0,0.0,34.0
+ORD-10340,CUST-1107,Notebook,Stationery,24-10-2026,5,3.25,15.0,Upi,Shipped,Bengaluru,16.25,2.4375,13.8125
+ORD-10494,CUST-1105,Usb-c cable,Accessories,08-04-2026,3,8.5,0.0,Net banking,Returned,Mumbai,25.5,0.0,25.5
+ORD-10196,CUST-1104,Desk lamp,Home,21-10-2026,5,22.75,10.0,Cash on delivery,Processing,Chennai,113.75,11.375,102.375
+ORD-10344,CUST-1172,Wireless mouse,Electronics,08-02-2026,5,15.99,0.0,Credit card,Delivered,Hyderabad,79.95,0.0,79.95
+ORD-10138,CUST-1087,Laptop stand,Accessories,16-05-2026,1,29.99,10.0,Net banking,Cancelled,Kochi,29.99,2.9989999999999997,26.991
+ORD-10261,CUST-1142,Usb-c cable,Accessories,22-11-2026,3,8.5,0.0,,Shipped,Kochi,25.5,0.0,25.5
+ORD-10039,CUST-1018,Usb-c cable,Accessories,01-11-2026,2,8.5,0.0,Debit card,Cancelled,Chennai,17.0,0.0,17.0
+ORD-10202,CUST-1119,Usb-c cable,Accessories,10-09-2026,2,8.5,20.0,Net banking,Returned,Hyderabad,17.0,3.4,13.6
+ORD-10471,CUST-1007,Desk lamp,Home,03-04-2026,4,22.75,5.0,Upi,Returned,Bengaluru,91.0,4.55,86.45
+ORD-10291,CUST-1177,Bluetooth speaker,Electronics,17-04-2026,3,45.0,5.0,Cash on delivery,Processing,Hyderabad,135.0,6.75,128.25
+ORD-10449,CUST-1127,Bluetooth speaker,Electronics,30-10-2026,4,45.0,5.0,Debit card,Returned,Delhi,180.0,9.0,171.0
+ORD-10190,CUST-1107,Water bottle,Home,15-08-2026,4,12.0,15.0,Upi,Shipped,Delhi,48.0,7.2,40.8
+ORD-10252,CUST-1114,Laptop stand,Accessories,30-03-2026,1,29.99,10.0,Credit card,Processing,Kochi,29.99,2.9989999999999997,26.991
+ORD-10112,CUST-1180,Wireless mouse,Electronics,25-05-2026,,15.99,5.0,Cash on delivery,Delivered,,,,
+ORD-10438,CUST-1134,Wireless mouse,Electronics,27-06-2026,2,15.99,10.0,Net banking,Processing,Bengaluru,31.98,3.198,28.782
+ORD-10184,CUST-1173,Water bottle,Home,11-11-2026,5,12.0,15.0,Net banking,Delivered,,60.0,9.0,51.0
+ORD-10153,CUST-1107,Laptop stand,Accessories,17-06-2026,1,29.99,5.0,Debit card,Shipped,Bengaluru,29.99,1.4994999999999998,28.490499999999997
+ORD-10313,CUST-1043,Bluetooth speaker,Electronics,18-03-2026,5,45.0,15.0,Upi,Returned,Hyderabad,225.0,33.75,191.25
+ORD-10326,CUST-1082,Notebook,Stationery,22-10-2026,2,3.25,20.0,Net banking,Returned,Delhi,6.5,1.3,5.2
+ORD-10192,CUST-1154,Notebook,Stationery,22-07-2026,1,3.25,,Credit card,,Bengaluru,3.25,,
+ORD-10045,CUST-1003,Notebook,Stationery,28-09-2026,5,3.25,20.0,Net banking,,Kochi,16.25,3.25,13.0
+ORD-10445,CUST-1070,Bluetooth speaker,Electronics,13-06-2026,4,45.0,20.0,Credit card,Returned,,180.0,36.0,144.0
+ORD-10276,CUST-1144,Wireless mouse,Electronics,19-10-2026,4,15.99,0.0,,Processing,Pune,63.96,0.0,63.96
+ORD-10007,CUST-1021,Keyboard,Electronics,13-07-2026,5,34.99,0.0,Net banking,Processing,Delhi,174.95000000000002,0.0,174.95000000000002
+ORD-10251,CUST-1074,Notebook,Stationery,10-11-2026,4,3.25,0.0,Cash on delivery,Shipped,,13.0,0.0,13.0
+ORD-10312,CUST-1020,Keyboard,Electronics,05-07-2026,5,34.99,20.0,Net banking,Delivered,Chennai,174.95000000000002,34.99,139.96
+ORD-10001,CUST-1063,Usb-c cable,Accessories,21-05-2026,1,8.5,20.0,Debit card,Shipped,Kochi,8.5,1.7,6.8
+ORD-10429,CUST-1019,Bluetooth speaker,Electronics,01-11-2026,4,45.0,20.0,,Delivered,Mumbai,180.0,36.0,144.0
+ORD-10392,CUST-1091,Water bottle,Home,28-06-2026,5,12.0,0.0,,Returned,Bengaluru,60.0,0.0,60.0
+ORD-10384,CUST-1179,Desk lamp,Home,13-08-2026,4,22.75,0.0,Cash on delivery,Processing,Chennai,91.0,0.0,91.0
+ORD-10433,CUST-1022,Water bottle,Home,25-07-2026,4,12.0,20.0,Net banking,Returned,Pune,48.0,9.6,38.4
+ORD-10069,,Water bottle,Home,05-05-2026,4,12.0,10.0,Credit card,Delivered,Delhi,48.0,4.8,43.2
+ORD-10487,CUST-1090,Bluetooth speaker,Electronics,02-04-2026,2,45.0,20.0,Upi,Delivered,Kochi,90.0,18.0,72.0
+ORD-10168,CUST-1045,Laptop stand,Accessories,09-05-2026,2,29.99,15.0,Credit card,Delivered,Bengaluru,59.98,8.997,50.983
+ORD-10393,CUST-1173,Notebook,Stationery,13-02-2026,5,3.25,15.0,Debit card,Processing,Chennai,16.25,2.4375,13.8125
+ORD-10219,CUST-1115,Bluetooth speaker,Electronics,26-05-2026,4,45.0,15.0,Debit card,Returned,Bengaluru,180.0,27.0,153.0
+ORD-10043,CUST-1130,Usb-c cable,Accessories,20-04-2026,1,8.5,15.0,Upi,Shipped,Mumbai,8.5,1.275,7.225
+ORD-10367,CUST-1069,Laptop stand,Accessories,13-03-2026,4,29.99,0.0,Upi,Processing,Hyderabad,119.96,0.0,119.96
+ORD-10346,CUST-1171,Desk lamp,Home,23-11-2026,1,22.75,15.0,Net banking,Cancelled,Kochi,22.75,3.4125,19.3375
+ORD-10073,CUST-1164,Keyboard,Electronics,07-05-2026,4,34.99,5.0,Upi,Returned,Hyderabad,139.96,6.998000000000001,132.96200000000002
+ORD-10024,CUST-1109,Laptop stand,Accessories,07-11-2026,3,29.99,15.0,Debit card,Returned,Delhi,89.97,13.4955,76.4745
+ORD-10399,CUST-1145,Keyboard,Electronics,12-02-2026,4,34.99,0.0,Credit card,Shipped,Mumbai,139.96,0.0,139.96
+ORD-10186,CUST-1169,Wireless mouse,Electronics,17-10-2026,2,15.99,0.0,Cash on delivery,Delivered,Bengaluru,31.98,0.0,31.98
+ORD-10349,CUST-1050,Usb-c cable,Accessories,04-05-2026,5,8.5,0.0,Net banking,Returned,Mumbai,42.5,0.0,42.5
+ORD-10104,CUST-1012,Wireless mouse,Electronics,21-05-2026,5,15.99,0.0,Credit card,Returned,Mumbai,79.95,0.0,79.95
+ORD-10408,CUST-1180,Water bottle,Home,06-03-2026,1,12.0,5.0,Debit card,Shipped,Bengaluru,12.0,0.6,11.4
+ORD-10212,CUST-1021,Notebook,Stationery,20-06-2026,5,3.25,0.0,Net banking,Shipped,Mumbai,16.25,0.0,16.25
+ORD-10068,CUST-1107,Keyboard,Electronics,22-08-2026,5,34.99,0.0,Net banking,Shipped,Kochi,174.95000000000002,0.0,174.95000000000002
+ORD-10026,CUST-1006,Bluetooth speaker,Electronics,23-06-2026,2,45.0,0.0,,Returned,Bengaluru,90.0,0.0,90.0
+ORD-10197,CUST-1159,Water bottle,Home,29-03-2026,1,12.0,5.0,Cash on delivery,Processing,Chennai,12.0,0.6,11.4
+ORD-10176,CUST-1168,Water bottle,Home,28-02-2026,1,12.0,20.0,Net banking,Shipped,Hyderabad,12.0,2.4,9.6
